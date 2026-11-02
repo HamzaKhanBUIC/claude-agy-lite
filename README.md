@@ -46,8 +46,16 @@ This uses about 16-20 GB of the SSD.
 
 ## 3. Install this setup
 
+The repo is private, so sign in to GitHub first (once):
+
 ```powershell
-git clone <this private repo url> "$HOME\claude-agy-lite"
+winget install GitHub.cli
+```
+```powershell
+gh auth login
+```
+```powershell
+gh repo clone HamzaKhanBUIC/claude-agy-lite "$HOME\claude-agy-lite"
 ```
 ```powershell
 pwsh -File "$HOME\claude-agy-lite\install.ps1" -WithClaudeMd
