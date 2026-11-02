@@ -1,0 +1,12 @@
+{
+  "type": "object",
+  "properties": {
+    "status": { "type": "string", "enum": ["done", "partial", "blocked", "failed"] },
+    "summary": { "type": "string", "description": "Two or three sentences: what you did and the outcome." },
+    "files_changed": { "type": "array", "items": { "type": "string" } },
+    "commands_run": { "type": "array", "items": { "type": "string" } },
+    "report": { "type": "string", "description": "The main deliverable as markdown: findings, research answer, or review. Empty if the task was only file edits." },
+    "notes": { "type": "string", "description": "Anything the orchestrator must know: assumptions, what is unverified, what blocked you." }
+  },
+  "required": ["status", "summary", "files_changed", "commands_run"]
+}

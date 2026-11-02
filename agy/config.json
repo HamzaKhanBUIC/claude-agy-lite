@@ -1,0 +1,18 @@
+{
+  "jobsDir": "%LOCALAPPDATA%\\agy-jobs",
+  "maxParallel": 2,
+  "minFreeCommitGB": 2.0,
+  "slotWaitSec": 900,
+  "warmupSec": 8,
+  "defaultTimeoutSec": 900,
+  "hangGraceSec": 90,
+  "maxReportChars": 8000,
+  "models": {
+    "fast": "gemini-3.8-flash-low",
+    "medium": "gemini-3.8-flash-medium",
+    "default": "gemini-3.8-flash-high",
+    "deep": "gemini-4-argon-medium",
+    "max": "gemini-4-argon-high"
+  },
+  "fallbackModel": "gemini-4-argon-medium"
+}
