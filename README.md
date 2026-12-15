@@ -46,7 +46,7 @@ This uses about 16-20 GB of the SSD.
 
 ## 3. Install this setup
 
-The repo is private, so sign in to GitHub first (once):
+Clone the repository and run the installer (sign in with `gh auth login` first if using GitHub CLI):
 
 ```powershell
 winget install GitHub.cli
